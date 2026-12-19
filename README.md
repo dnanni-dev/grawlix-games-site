@@ -9,7 +9,7 @@ Source for the Holy Grawlix Games websites.
 | `archive/temp-landing/` | The old temporary "in development" landing page | |
 | `archive/grawlix-figma-v1/` | The earlier "Grawlix Games" site, kept for reference | [grawlix-games.pages.dev/archive](https://grawlix-games.pages.dev/archive) |
 
-Both live sites read their files straight from this repo's `main` branch, so a push goes live within a few minutes. holygrawlix.com is open to search engines (robots.txt and sitemap.xml at the root); the pages.dev preview stays noindex. The contact form posts to the `respeclabs-contact` Cloudflare Worker (source in the respeclabs-site repo), which emails hello@holygrawlix.com with the subject "New message from <name> via the Holy Grawlix Games website".
+Both live sites read their files straight from this repo's `main` branch, so a push goes live within a few minutes. holygrawlix.com is served by the Cloudflare Worker `holygrawlix-temp` (reference copy in `worker/`), which only serves index.html, sitemap.xml, og-image.png and brand/ files, and generates robots.txt itself. It's open to search engines; the pages.dev preview stays noindex. The contact form posts to the `respeclabs-contact` Cloudflare Worker (source in the respeclabs-site repo), which emails hello@holygrawlix.com with the subject "New message from <name> via the Holy Grawlix Games website".
 
 ## Brand (`brand/`)
 
