@@ -178,6 +178,18 @@
   .form-status.ok{color:#1E7A3A}.form-status.err{color:var(--red)}.form-status.warn{color:var(--muted)}
   form .btn:disabled{opacity:.7;cursor:default;transform:none}
 
+  /* 05 Grawlix */
+  .grawlix-sec{padding:88px 0;border-top:var(--line) solid var(--ink)}
+  .grawlix-sec .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+  .define{background:#fff;padding:28px 30px 26px;transform:rotate(-.8deg)}
+  .define .word{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px}
+  .define .word strong{font-family:var(--display);font-weight:400;font-size:52px;letter-spacing:.02em;line-height:1}
+  .define .word span{color:var(--muted)}
+  .define .eg{display:inline-block;margin:16px 0 14px;padding:4px 12px 2px;background:var(--yellow);border:var(--line) solid var(--ink);font-family:var(--display);font-size:34px;letter-spacing:.08em;line-height:1.1;transform:rotate(-2deg)}
+  .define p{font-size:19px}
+  .define p+p{margin-top:12px}
+  .define .ours{font-weight:700}
+
   /* Footer */
   footer{background:var(--ink);color:var(--paper);padding:56px 0 40px}
   .foot-top{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
@@ -202,7 +214,7 @@
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
   @media (max-width:980px){
-    .hero .wrap,.project .wrap,.about .wrap,.contact-sec .wrap{grid-template-columns:1fr;gap:48px}
+    .hero .wrap,.project .wrap,.about .wrap,.contact-sec .wrap,.grawlix-sec .wrap{grid-template-columns:1fr;gap:48px}
     .hero-panel{max-width:520px;width:100%;margin:0 auto}
     .links{grid-template-columns:1fr}
   }
@@ -224,6 +236,11 @@
     .balloon{font-size:19px;padding:12px 18px}
     .narration{font-size:16px}
     .foot-top img{height:44px}
+    .grawlix-sec{padding:64px 0}
+    .define{padding:20px}
+    .define .word strong{font-size:44px}
+    .define .eg{font-size:28px}
+    .define p{font-size:17px}
   }
 </style>
 </head>
@@ -348,6 +365,20 @@
           <p class="form-status" role="status" aria-live="polite"></p>
         </div>
       </form>
+    </div>
+  </section>
+  <section class="grawlix-sec" id="grawlix">
+    <div class="wrap">
+      <div>
+        <p class="sec-label label rv"><b>05</b> / Fine print</p>
+        <h2 class="rv">What’s a<br><em>grawlix?</em></h2>
+      </div>
+      <div class="define panel rv pop" style="--r:-.8deg">
+        <p class="word"><strong>grawlix</strong><span class="label">noun · graw-licks</span></p>
+        <p class="eg" aria-label="For example: #$@&amp;%!">#$@&amp;%!</p>
+        <p>The string of symbols comics use in place of a curse word. Cartoonist Mort Walker gave it its name.</p>
+        <p class="ours">So “Holy Grawlix” is what you shout when a game really gets you. All of the feeling, none of the bad words.</p>
+      </div>
     </div>
   </section>
 </main>
