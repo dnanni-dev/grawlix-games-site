@@ -190,7 +190,8 @@
   .define-word{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:26px 0 22px;padding-bottom:24px;border-bottom:2px solid #2A2933}
   .define-word strong{display:block;font-family:var(--display);font-weight:400;font-size:72px;letter-spacing:.02em;line-height:.9;color:var(--paper)}
   .define-word small{display:block;margin-top:10px;color:var(--yellow)}
-  .define .burst{font-family:var(--display);font-size:56px;line-height:1;letter-spacing:.04em}
+  .define .burst{flex:none;font-family:var(--display);font-size:56px;line-height:1;letter-spacing:0}
+  .define .burst span{width:.7em;min-width:0;text-align:center}
   .define p.def{font-size:19px;color:#D9D6E0}
   .define p.def b{color:var(--paper)}
 
@@ -242,8 +243,9 @@
     .narration{font-size:16px}
     .foot-top img{height:44px}
     .define{padding:20px;box-shadow:7px 7px 0 var(--red),7px 7px 0 3px var(--ink)}
-    .define-word strong{font-size:58px}
-    .define .burst{font-size:44px}
+    .define-word{flex-wrap:nowrap;gap:12px}
+    .define-word strong{font-size:46px}
+    .define .burst{font-size:30px}
     .define p.def{font-size:17px}
   }
 </style>
