@@ -189,8 +189,9 @@
   .define-word{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:26px 0 22px;padding-bottom:24px;border-bottom:2px solid #2A2933}
   .define-word strong{display:block;font-family:var(--display);font-weight:400;font-size:72px;letter-spacing:.02em;line-height:.9;color:var(--paper)}
   .define-word small{display:block;margin-top:10px;color:var(--yellow)}
-  .define .burst{flex:none;font-family:var(--display);font-size:56px;line-height:1;letter-spacing:0}
-  .define .burst span{width:.7em;min-width:0;text-align:center}
+  /* Fixed width that fits the widest four different symbols (@ % # &), so the badge never resizes or overlaps */
+  .define .burst{flex:none;width:3.7em;text-align:center;white-space:nowrap;font-family:var(--display);font-size:56px;line-height:1;letter-spacing:0}
+  .define .burst span{min-width:0}
   .define p.def{font-size:19px;color:#D9D6E0}
   .define p.def b{color:var(--paper)}
 
@@ -432,7 +433,8 @@
     var chars = '#$@!%&*?', spans = document.querySelectorAll('.glogo .burst span, .define .burst span');
     setInterval(function () {
       var s = spans[Math.floor(Math.random() * spans.length)], c;
-      do { c = chars[Math.floor(Math.random() * chars.length)]; } while (c === s.textContent);
+      var used = Array.prototype.map.call(s.parentNode.children, function (x) { return x.textContent; });
+      do { c = chars[Math.floor(Math.random() * chars.length)]; } while (used.indexOf(c) !== -1);
       s.textContent = c;
     }, 900);
   })();
