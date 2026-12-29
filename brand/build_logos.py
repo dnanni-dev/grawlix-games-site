@@ -2,6 +2,7 @@
 
 Outputs (in ./logo):
   holygrawlix-horizontal-{dark,light}.svg   one-line lockup: HOLY [#$@!] GAMES
+  holygrawlix-horizontal-light-tight.svg    same, cropped to the ink (phone header)
   holygrawlix-stacked-{dark,light}.svg      three-row lockup: HOLY / [#$@!] / GAMES
   holygrawlix-icon.svg                      grawlix burst only (#$ over @!), transparent
   holygrawlix-icon-app.svg                  icon on a dark rounded square (app/touch icon)
@@ -103,6 +104,10 @@ files = {
 }
 for n, s in files.items():
     open(os.path.join(OUT, n), 'w').write(s); print(n, len(s))
+# Same one-line lockup cropped to the ink (no padding), for the phone header
+_h = horizontal(BLACK); _full = 'viewBox="0 0 1567 368" width="1567" height="368"'
+assert _full in _h, 'lockup size changed: update the tight crop'
+open(os.path.join(OUT, 'holygrawlix-horizontal-light-tight.svg'), 'w').write(_h.replace(_full, 'viewBox="36 32 1508 307" width="1508" height="307"'))
 # Width of the one-line lockup in em (for the website's layout switch)
 print('ONE_LINE_EM', round((adv('HOLY', 1) + 0.308 + adv('#$@!', 1, TR / S) + 0.62 + 0.128 + adv('GAMES', 1)), 3))
 

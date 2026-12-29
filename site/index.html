@@ -229,8 +229,11 @@
   @media (max-width:720px){
     :root{--gutter:16px;--shadow:4px 4px 0 var(--ink)}
     body{font-size:17px}
-    header .wrap{height:68px}
-    .logo img{height:32px}
+    header .wrap{height:68px;gap:14px}
+    /* Phones: tight-cropped logo fills the space left of the button */
+    .logo{flex:0 1 232px;min-width:0}
+    .logo img{display:block;width:100%;height:auto}
+    nav{flex:none}
     nav a:not(.btn){display:none}
     nav .btn{font-size:17px;padding:7px 12px 5px}
     .hero{padding:44px 0 64px}
@@ -258,7 +261,7 @@
 
 <header>
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="Holy Grawlix Games home"><img src="/brand/logo/holygrawlix-horizontal-light.svg" alt="Holy Grawlix Games" width="260" height="46"></a>
+    <a class="logo" href="#top" aria-label="Holy Grawlix Games home"><picture><source media="(max-width:720px)" srcset="/brand/logo/holygrawlix-horizontal-light-tight.svg" width="1508" height="307"><img src="/brand/logo/holygrawlix-horizontal-light.svg" alt="Holy Grawlix Games" width="260" height="46"></picture></a>
     <nav aria-label="Main">
       <a href="#project">The project</a>
       <a href="#studio">The studio</a>
