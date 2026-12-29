@@ -1,3 +1,4 @@
+// OUTDATED: draws the old "Something's brewing!" bubble. The approved "Use Your Imagination" PNG in this folder (Dec 29, 2026) replaced its output; running this would overwrite it.
 const { chromium } = require('playwright'); const fs=require('fs');
 const OUT='/home/claude/grawlix-games-site/brand/social/facebook/';
 const css=fs.readFileSync('fontcss.css','utf8');

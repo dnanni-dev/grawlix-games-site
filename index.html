@@ -10,12 +10,12 @@
 <meta property="og:title" content="Holy Grawlix Games | Small studio. Big game energy.">
 <meta property="og:description" content="A solo independent game studio built on 25+ years of AAA game development. Something good is brewing.">
 <meta property="og:url" content="https://holygrawlix.com/">
-<meta property="og:image" content="https://holygrawlix.com/og-image.png">
+<meta property="og:image" content="https://holygrawlix.com/og-image.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Holy Grawlix Games logo in a comic panel: Meanwhile, at a tiny indie studio. Something's brewing! holygrawlix.com">
+<meta property="og:image:alt" content="Holy Grawlix Games logo in a comic panel: Meanwhile, at a tiny indie studio. Use your imagination. holygrawlix.com">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://holygrawlix.com/og-image.png">
+<meta name="twitter:image" content="https://holygrawlix.com/og-image.png?v=2">
 <link rel="canonical" href="https://holygrawlix.com/">
 <meta name="theme-color" content="#F4F1EA">
 <link rel="icon" type="image/svg+xml" href="/brand/logo/holygrawlix-icon.svg">
@@ -77,13 +77,15 @@
   .hero-panel{position:relative;aspect-ratio:1/1.02;background:var(--paper-2);display:flex;align-items:center;justify-content:center;transform:rotate(1.2deg)}
   .hero-panel .dots-blue{position:absolute;inset:0;background-image:radial-gradient(rgba(47,85,212,.22) 1.4px,transparent 1.7px);background-size:12px 12px}
   .narration{position:absolute;top:-3px;left:-3px;background:var(--yellow);border:var(--line) solid var(--ink);padding:10px 14px 8px;font-family:var(--display);font-size:20px;letter-spacing:.05em;line-height:1.05}
-  .balloon{position:absolute;right:4%;bottom:4.5%;background:#fff;border:var(--line) solid var(--ink);border-radius:50%/44%;padding:16px 26px;font-family:var(--display);font-size:24px;letter-spacing:.03em;line-height:1;transform:rotate(-3deg)}
-  .balloon::after{content:"";position:absolute;left:20%;bottom:-20px;width:26px;height:26px;background:#fff;border-right:var(--line) solid var(--ink);border-bottom:var(--line) solid var(--ink);transform:skewX(32deg) rotate(10deg)}
   .spark{position:absolute;width:28px;height:28px;color:var(--ink)}
-  .spark.s1{top:16%;right:12%}.spark.s2{bottom:30%;left:9%;width:20px;height:20px;color:var(--red)}.spark.s3{top:28%;left:16%;width:16px;height:16px;color:var(--blue)}
+  .spark.s1{bottom:12%;right:11%}.spark.s2{bottom:30%;left:9%;width:20px;height:20px;color:var(--red)}.spark.s3{top:28%;left:16%;width:16px;height:16px;color:var(--blue)}
 
   /* Live logo (same rules as the landing page): one line when wide, three rows otherwise */
   .glogo{font-family:var(--display);font-weight:400;line-height:.9;letter-spacing:.02em;display:flex;flex-direction:column;align-items:center;gap:.1em;font-size:clamp(56px,9vw,112px);position:relative}
+  .glogo{top:.24em}
+  .balloon{position:absolute;left:calc(50% + 1.36em);top:.8em;width:max(1.6em,116px);aspect-ratio:200/200;transform:translate(-56%,-100%) rotate(-3deg);transform-origin:56% 100%}
+  .balloon svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+  .balloon b{position:absolute;left:0;right:0;top:22.5%;transform:translateY(-50%);text-align:center;font-weight:400;font-size:max(.23em,17px);letter-spacing:.03em;line-height:1}
   .burst{position:relative;display:inline-block;color:var(--ink);padding:.12em .32em .02em;transform:rotate(-4deg);isolation:isolate}
   .burst::before,.burst::after{content:"";position:absolute;z-index:-1;clip-path:polygon(0% 18%,9% 0%,24% 12%,38% 0%,52% 10%,66% 0%,80% 12%,93% 2%,100% 20%,94% 38%,100% 56%,94% 74%,100% 92%,84% 88%,70% 100%,56% 90%,42% 100%,28% 90%,14% 100%,4% 84%,0% 64%,6% 44%)}
   .burst::before{inset:-.1em -.08em;background:var(--ink)}
@@ -239,8 +241,8 @@
     .stat b{font-size:68px}
     form,.cart{padding:20px}
     .cart{box-shadow:7px 7px 0 var(--red),7px 7px 0 3px var(--ink)}
-    .balloon{font-size:19px;padding:12px 18px}
     .narration{font-size:16px}
+    .glogo{top:.55em}
     .foot-top img{height:44px}
     .define{padding:20px;box-shadow:7px 7px 0 var(--red),7px 7px 0 3px var(--ink)}
     .define-word{flex-wrap:nowrap;gap:12px}
@@ -280,8 +282,7 @@
         <div class="dots-blue"></div>
         <p class="narration">Meanwhile, at a tiny<br>indie studio…</p>
         <i class="px spark s1" data-px="spark"></i><i class="px spark s2" data-px="spark"></i><i class="px spark s3" data-px="spark"></i>
-        <div class="glogo"><span>Holy</span><span class="burst"><span>#</span><span>$</span><span>@</span><span>!</span></span><span>Games</span></div>
-        <p class="balloon">Something’s brewing!</p>
+        <div class="glogo"><span>Holy</span><span class="burst"><span>#</span><span>$</span><span>@</span><span>!</span></span><span>Games</span><p class="balloon"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M88 86.7 L112 197 L122 85.9 A97 42 0 1 0 88 86.7Z" fill="#fff" stroke="#0B0B10" stroke-width="3" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg><b>Use your<br>imagination</b></p></div>
       </div>
     </div>
   </div>
